@@ -820,12 +820,12 @@ const isPasswordValid =
               <div>
                 <label className="block mb-1 font-medium text-green-800">Name</label>
                 <input
-  type="text"
-  value={name}
-  onChange={(e) => handleNameChange(e.target.value)}
-  placeholder="Enter name"
-  className="w-full border border-green-200 rounded-md px-3 py-2 focus:ring-2 focus:ring-green-500"
-/>
+                  type="text"
+                  value={name}
+                  onChange={(e) => handleNameChange(e.target.value)}
+                  placeholder="Enter name"
+                  className="w-full border border-green-200 rounded-md px-3 py-2 focus:ring-2 focus:ring-green-500"
+                />
 
               </div>
 
@@ -833,12 +833,12 @@ const isPasswordValid =
               <div>
                 <label className="block mb-1 font-medium text-green-800">Employee ID/User Name</label>
                <input
-  type="text"
-  value={employeeId}
-  onChange={(e) => handleEmployeeIdChange(e.target.value)}
-  placeholder="Enter employee id"
-  className="w-full border border-green-200 rounded-md px-3 py-2 focus:ring-2 focus:ring-green-500"
-/>
+                  type="text"
+                  value={employeeId}
+                  onChange={(e) => handleEmployeeIdChange(e.target.value)}
+                  placeholder="Enter employee id"
+                  className="w-full border border-green-200 rounded-md px-3 py-2 focus:ring-2 focus:ring-green-500"
+                />
 
               </div>
 
