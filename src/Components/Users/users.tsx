@@ -918,26 +918,26 @@ const isPasswordValid =
               <div>
                 <label className="block mb-1 font-medium text-green-800">User Type</label>
                 <select
-  value={designation}
-  onChange={(e) => {
-    const newDesignation = Number(e.target.value);
-    setDesignation(newDesignation);
+              value={designation}
+              onChange={(e) => {
+                const newDesignation = Number(e.target.value);
+                setDesignation(newDesignation);
 
-    // Reset category/subcategory/counters
-    setSelectedCategoryIds([]);
-    setSelectedSubcategories([]);
-    setSelectedCounterIds([]);
-    setSubcatCounters({});
-    setLoadingCountersBySubcat({});
-  }}
-  className="w-full border border-green-200 rounded-md px-3 py-2 focus:ring-2 focus:ring-green-500"
->
-  {ROLE_OPTIONS.map((r) => (
-    <option key={r.value} value={r.value}>
-      {r.label}
-    </option>
-  ))}
-</select>
+                // Reset category/subcategory/counters
+                setSelectedCategoryIds([]);
+                setSelectedSubcategories([]);
+                setSelectedCounterIds([]);
+                setSubcatCounters({});
+                setLoadingCountersBySubcat({});
+              }}
+              className="w-full border border-green-200 rounded-md px-3 py-2 focus:ring-2 focus:ring-green-500"
+            >
+              {ROLE_OPTIONS.map((r) => (
+                <option key={r.value} value={r.value}>
+                  {r.label}
+                </option>
+              ))}
+            </select>
 
               </div>
               {/* Category - hide for MIS */}
