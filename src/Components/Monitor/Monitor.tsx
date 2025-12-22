@@ -319,7 +319,7 @@ const Monitor: React.FC<MonitorProps> = ({ fullScreen, setFullScreen }) => {
   }
 
   /* ✅ NORMAL MODE */
-  return (
+   return (
     <div className="min-h-screen bg-linear-to-br from-blue-50 to-green-50 p-6">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-8">
